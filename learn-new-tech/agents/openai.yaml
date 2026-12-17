@@ -1,0 +1,4 @@
+interface:
+  display_name: "从零学习新技术"
+  short_description: "Learn new tech from scratch; write a structured learning doc"
+  default_prompt: "Use $learn-new-tech to research a new technology from primary sources and write a structured learning document."
